@@ -1,0 +1,199 @@
+/* Light Theme Color Scheme */
+:root {
+  --primary-color: #3b82f6;
+  --primary-dark: #1e40af;
+  --bg-light: #f8fafc;
+  --bg-white: #ffffff;
+  --text-dark: #1e293b;
+  --text-light: #64748b;
+  --border-light: #e2e8f0;
+  --border-gray: #cbd5e1;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 2px 0 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+
+.navbar {
+  height: 50px;
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-color) 100%);
+  color: white;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  padding-left: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  box-shadow: var(--shadow-md);
+  z-index: 100;
+}
+
+.body {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 240px;
+  background: var(--bg-white);
+  padding: 16px;
+  box-shadow: var(--shadow-md);
+  z-index: 1000;
+  border-right: 1px solid var(--border-light);
+  overflow-y: auto;
+}
+
+.sidebar h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+  margin-top: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.sidebar h3:first-child {
+  margin-top: 0;
+}
+
+.sensorBox {
+  background: var(--bg-light);
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: var(--text-dark);
+  border-left: 3px solid var(--primary-color);
+  transition: all 0.2s ease;
+}
+
+.sensorBox:hover {
+  background: #f1f5f9;
+  transform: translateX(2px);
+}
+
+.sidebar hr {
+  margin: 16px 0;
+  border: none;
+  border-top: 1px solid var(--border-light);
+}
+
+.btn {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-gray);
+  background: var(--bg-white);
+  color: var(--text-dark);
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--bg-light);
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.activeBtn {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--primary-color);
+  background: var(--primary-color);
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+}
+
+.activeBtn:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.4);
+}
+
+.activeBtn:active {
+  transform: scale(0.98);
+}
+
+.mapArea {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-light);
+}
+
+/* Admin login modal */
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.loginBox {
+  width: 340px;
+  background: var(--bg-white);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(16,24,40,0.15);
+}
+
+.loginBox h2 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.loginInput {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.loginActions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.logoutBtn {
+  margin-top: 12px;
+  background: #ef4444;
+  color: white;
+  border: none;
+}
